@@ -341,4 +341,4 @@ If you found this project helpful, please give it a ⭐ to show your support!
 
 ---
 
-**Built for production readiness, observability, and reliability — suitable for Java/Spring Boot backend developer portfolios and technical interviews.**
+**Built for production readiness, observability, and reliability — suitable for Java/Spring Boot backend developer portfolios and technical interviews.**.
